@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Stack+Sans+Text:wght@200..700&display=swap');
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    padding-top: 5rem; 
+    box-sizing: border-box;
+    margin: 0;
+    font-family: "Stack Sans Text", sans-serif;
+  }
+
+.wrapper {
+  background-color: #fffffffd;
+  border-radius: 10px;
+  text-align: center;
+  color: #0c0000;
+  font-size: 28px;
+  width: 400px;
+  max-width: 25rem;
+  padding: 0.70rem;
+  font-family: "Marcellus SC";
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: row;
+}
+
+input {
+  margin: 5px; 
+  padding: 5px;
+  width: 20rem;
+  height: 1.5rem;
+  margin-top: 25px;
+}
+
+.botao {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #fff;
+  padding: 15px 32px;
+  text-align: center;
+  font-size: 16px;
+  margin-top: 30px;
+  border-radius: 8px;
+  transition: background-color 0.5s ease;
+  width: 20rem;
+}
+
+.botao:hover {
+  background-color: #1c2b42c5;
+}
+
+h5 {
+    text-align: left;
+    font-size: medium;
+}
+
+
+#Esqueceu {
+    text-align: right;
+}
+
+.image {
+  width: 300px;
+height: 200px;
+background-image:
+linear-gradient(rgba(0, 0, 255, 0.4), rgba(0, 0, 255, 0.4)), /* azul translúcido
+do */
+
+url('image/image.png');
+background-size: cover;
+background-position: center;
+border-radius: 12px;
+    /* background: linear-gradient(135deg, rgba (108, 99, 255, 0.30) 0%, rgba (139, 127, 255, 0.30) 100%),
+    url('../login-com-imagem/image/image.png') center/cover no-repeat; */
+}
+
+h2 {
+    text-align: c;
+}

@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Marcellus&display=swap');
+
+body {
+    min-height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    padding-top: 5rem; 
+    box-sizing: border-box;
+  }
+
+.wrapper {
+  background-color: #fffffffd;
+  border-radius: 10px;
+  text-align: center;
+  color: #0c0000;
+  font-size: 28px;
+  width: 100%;
+  max-width: 22rem;
+  padding: 2rem;
+  font-family: "Marcellus SC";
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+input {
+border-color: rgb(192, 201, 201);
+  margin: 5px; 
+  padding: 5px;
+  width: 17rem;
+  height: 1.5rem;
+  margin-top: 25px;
+}
+
+.botao {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #fff;
+  padding: 15px 32px;
+  text-align: center;
+  font-size: 16px;
+  margin-top: 30px;
+  border-radius: 8px;
+  transition: background-color 0.5s ease;
+  width: 16rem;
+}
+
+.botao:hover {
+  background-color: #1c2b42c5;
+}
+
+h5 {
+    text-align: left;
+    font-size: medium;
+}
